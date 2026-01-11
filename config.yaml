@@ -1,0 +1,46 @@
+# SBB Tables to Excel Configuration
+# ---------------------------------
+
+# PDF extraction settings
+extraction:
+  # Page numbers to extract tables from (comma-separated or ranges like 1-5)
+  pages: "15,18,20,22,23,24,28"
+  
+  # Camelot stream flavor parameters
+  camelot:
+    flavor: "stream"
+    edge_tol: 900
+    row_tol: 10
+    column_tol: 15
+    flag_size: true
+
+# Excel formatting settings
+excel:
+  # Maximum column width (characters)
+  max_column_width: 50
+  
+  # Header style
+  header:
+    bold: true
+    text_wrap: true
+    valign: "top"
+    fg_color: "#D7E4BD"
+    border: 1
+  
+  # Cell style
+  cell:
+    border: 1
+    align: "left"
+    valign: "vcenter"
+  
+  # Number style
+  number:
+    border: 1
+    num_format: "#,##0.00"
+
+# Optional: Map table index to custom sheet names
+# Leave empty to use default "Table 1", "Table 2", etc.
+sheet_names: {}
+  # 0: "Property Portfolio"
+  # 1: "Financial Summary"
+  # 2: "Income Statement"
